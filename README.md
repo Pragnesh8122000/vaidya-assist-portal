@@ -30,3 +30,7 @@ If you are developing a production application, we recommend enabling type-aware
 ```
 
 See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+
+## Author
+
+Built by [Pragnesh Prajapati](https://www.pragneshprajapati.com/), a backend engineer building production voice agents and chatbots.
